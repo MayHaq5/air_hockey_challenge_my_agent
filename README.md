@@ -2,18 +2,16 @@
 
 [ [Website] ](https://air-hockey-challenge.robot-learning.net/) [ [Documentation] ](https://air-hockey-challenges-docs.readthedocs.io/en/latest/)  [ [Discussion] ](https://github.com/AirHockeyChallenge/air_hockey_challenge/discussions)
 
-This is the source code for the Air Hockey Challenge.
+This is my modified code for personal agent in Air Hockey Challenge.
 
-The current released version is **Qualifying**.
 
 Please see the [documentation](https://air-hockey-challenges-docs.readthedocs.io/en/latest/) for Installation and usage.
 
-## Support
+## Modified Agent Code Author
 
-Please create github issues for technical questions and send email to
-[air-hockey-challenge@robot-learning.net](mailto:air-hockey-challenge@robot-learning.net) for organization questions
+Mayesha Haque
 
-## Authors and acknowledgment
+## Original Authors and acknowledgment
 
 Atalay Donat, Puze Liu, Jonas Guenster, and Davide Tateo
 
